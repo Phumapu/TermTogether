@@ -1,0 +1,27 @@
+=encoding utf8
+
+=head1 NAME
+
+perl5123delta - what is new for perl v5.12.3
+
+=head1 DESCRIPTION
+
+This document describes differences between the 5.12.2 release and
+the 5.12.3 release.
+
+If you are upgrading from an earlier release such as 5.12.1, first read
+L<perl5122delta>, which describes differences between 5.12.1 and
+5.12.2.  The major changes made in 5.12.0 are described in L<perl5120delta>.
+
+=head1 Incompatible Changes
+
+    There are no changes intentionally incompatible with 5.12.2. If any
+    exist, they are bugs and reports are welcome.
+
+=head1 Core Enhancements
+
+=head2 C<keys>, C<values> work on arrays
+
+You can now use the C<keys>, C<values>, C<each> builtin functions on arrays
+(previously you could only use them on hashes).  See L<perlfunc> for details.
+Thi
